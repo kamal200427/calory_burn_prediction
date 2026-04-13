@@ -1,0 +1,98 @@
+/* Import gaming font */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Orbitron', sans-serif;
+  background: radial-gradient(circle at top, #0a0f2c, #020617);
+  color: #ffffff;
+}
+
+/* Main container */
+.container {
+  text-align: center;
+  padding: 30px;
+}
+
+/* Title */
+h1 {
+  font-size: 2.5rem;
+  color: #00f7ff;
+  text-shadow: 0 0 10px #00f7ff, 0 0 20px #008cff;
+  margin-bottom: 25px;
+}
+
+/* Form */
+.form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px;
+  max-width: 850px;
+  margin: auto;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0, 140, 255, 0.3);
+  backdrop-filter: blur(10px);
+}
+
+/* Inputs */
+input, select {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #00f7ff;
+  background: transparent;
+  color: white;
+  outline: none;
+}
+
+input::placeholder {
+  color: #aaa;
+}
+
+/* Button */
+button {
+  grid-column: span 2;
+  padding: 14px;
+  background: linear-gradient(45deg, #00f7ff, #008cff);
+  color: #000;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+  text-transform: uppercase;
+  transition: 0.3s;
+}
+
+button:hover {
+  box-shadow: 0 0 15px #00f7ff, 0 0 30px #008cff;
+  transform: scale(1.05);
+}
+
+/* Result */
+.result {
+  margin-top: 25px;
+  font-size: 1.5rem;
+  color: #00ff9d;
+  text-shadow: 0 0 10px #00ff9d;
+}
+
+/* Chart box */
+.chart {
+  margin-top: 40px;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0, 140, 255, 0.3);
+}
+
+/* Chart title */
+.chart h2 {
+  color: #00f7ff;
+  text-shadow: 0 0 10px #00f7ff;
+}
+.bmr {
+  color: #00f7ff;
+  text-shadow: 0 0 10px #00f7ff;
+  margin-top: 10px;
+}
